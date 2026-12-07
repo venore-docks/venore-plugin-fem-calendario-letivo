@@ -1,7 +1,7 @@
-# @venore/plugin-calendarios — instruções para o Claude
+# @venore/plugin-fem-calendario-letivo — instruções para o Claude
 
 Plugin do [Venore Docks](https://github.com/venore-docks/venore-docks), instalado no core como dependência git
-(`@venore/plugin-calendarios`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
+(`@venore/plugin-fem-calendario-letivo`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
 Visão geral, fluxo, permissões e links para o WordPress: `README.md`.
 
 ## Regras de arquitetura
@@ -55,14 +55,14 @@ As regras são as do core — não copie para cá, leia lá quando a tarefa toca
 
 ```bash
 cd ../venore-docks
-npm pkg set "dependencies.@venore/plugin-calendarios=file:../venore-plugin-calendarios"   # não commitar
+npm pkg set "dependencies.@venore/plugin-fem-calendario-letivo=file:../venore-plugin-fem-calendario-letivo"   # não commitar
 npm install --no-audit --no-fund --loglevel=error
 npm run gen:registries:strict && npm run typecheck
 npm run test:plugins -- --reporter=dot
 git checkout package.json package-lock.json
 ```
 
-(Sem rede/npm: junction `node_modules/@venore/plugin-calendarios` → este repo e `node_modules` deste repo → core, mais
+(Sem rede/npm: junction `node_modules/@venore/plugin-fem-calendario-letivo` → este repo e `node_modules` deste repo → core, mais
 a entrada no `package.json`; restaure o `package.json` depois e rode `npm run gen:registries`.)
 Testes sem instalar nada: `.\scripts\run-tests.ps1` e `.\scripts\run-tests.ps1 -Integration`.
 

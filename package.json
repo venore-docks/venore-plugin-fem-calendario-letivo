@@ -1,6 +1,9 @@
 {
-  "name": "@venore/plugin-calendarios",
-  "version": "0.4.2",
+  "name": "@venore/plugin-fem-calendario-letivo",
+  "version": "0.5.0",
+  "venore": {
+    "key": "calendarios"
+  },
   "description": "Calendários letivos impressos por setor: o setor edita, valida e publica o PDF/PNG final, com URL estável para os sites (plugin do Venore Docks).",
   "private": true,
   "type": "module",

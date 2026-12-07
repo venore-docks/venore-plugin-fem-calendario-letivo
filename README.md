@@ -1,4 +1,4 @@
-# @venore/plugin-calendarios
+# @venore/plugin-fem-calendario-letivo
 
 Calendários letivos impressos da FEM no Venore Docks (Portal do Colaborador). Cada setor (Colégio Erasto
 Gaertner, Faculdade Fidelis, outros que vierem) marca as datas do seu calendário, valida e publica o **PDF**
@@ -114,7 +114,7 @@ Os eventos aparecem em **Próximos eventos** na página `/calendarios` e aliment
 
 ## Instalação numa instância
 
-1. Core: dependência `@venore/plugin-calendarios` no `package.json` (tag `v0.3.0`) e `calendarios` em
+1. Core: dependência `@venore/plugin-fem-calendario-letivo` no `package.json` (tag `v0.3.0`) e `calendarios` em
    `instances/<instância>.json`; deploy. Para as TVs, o Broadcast na versão **1.9.16** ou mais nova.
 2. `/admin/plugins` → **Instalar**, marcando **Popular com dados de exemplo** (seed "Calendários de 2026":
    Colégio Erasto Gaertner — base + 4 calendários — e Faculdade Fidelis — presencial e EaD).
